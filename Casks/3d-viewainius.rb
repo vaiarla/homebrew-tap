@@ -1,6 +1,9 @@
+# Homebrew cask, published in the tap repo vaiarla/homebrew-tap (Casks/3d-viewainius.rb).
+# mac/release.sh updates version and sha256 here; copy the file to the tap with each release.
+# Users run: brew install --cask vaiarla/tap/3d-viewainius
 cask "3d-viewainius" do
-  version "0.2.9"
-  sha256 "76da1b7af760326de3045271642beccc4ab6be963cfdebfc051a62692a56d820"
+  version "0.2.10"
+  sha256 "71270a1ba6cc9d4c8cfa0d6dab2bed082e4b1f72a8f8fead87512c4d52302d7a"
 
   url "https://github.com/vaiarla/3d-viewainius/releases/download/v#{version}/3D-Viewainius-#{version}.dmg"
   name "3D Viewainius"
@@ -14,7 +17,11 @@ cask "3d-viewainius" do
 
   zap trash: [
     "~/Library/Application Support/3D Viewainius",
+    "~/Library/Caches/com.viewainius.app",
+    "~/Library/HTTPStorages/com.viewainius.app",
     "~/Library/Logs/3D Viewainius",
+    "~/Library/Preferences/com.viewainius.app.plist",
+    "~/Library/WebKit/com.viewainius.app",
   ]
 
   # not notarized yet: macOS asks once on first launch
